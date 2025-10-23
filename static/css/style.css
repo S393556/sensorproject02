@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #1f1c2c, #928dab);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+  }
+  
+  header h1 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #00e5ff;
+  }
+  
+  header p {
+    font-size: 14px;
+    color: #e0e0e0;
+    margin-bottom: 25px;
+  }
+  
+  .upload-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #00e676;
+  }
+  
+  input[type="file"] {
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px dashed #00e676;
+    border-radius: 10px;
+    padding: 15px;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  input[type="file"]:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+  
+  button {
+    background: #00e5ff;
+    color: #000;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+  }
+  
+  button:hover {
+    background: #00b8d4;
+    transform: translateY(-2px);
+  }
+  
+  footer {
+    margin-top: 30px;
+    font-size: 13px;
+    color: #ccc;
+  }
+  
