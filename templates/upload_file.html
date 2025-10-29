@@ -4,43 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Wafer Fault Detection System</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
 <body>
-  <div class="main-container">
-    <div class="navbar">
+  <div class="container">
+    <header>
       <h1>🧠 Wafer Fault Detection</h1>
-    </div>
+      <p>Upload your wafer sensor dataset (CSV format) to predict whether wafers are Good or Faulty.</p>
+    </header>
 
-    <div class="content">
-      <div class="card">
-        <h2>Upload Wafer Sensor Data</h2>
-        <p>Upload your wafer sensor dataset (CSV format) below to predict whether wafers are <b>Good</b> or <b>Faulty</b>.</p>
-        
-        <form action="/predict" method="POST" enctype="multipart/form-data" class="upload-form">
-          <div class="file-input">
-            <label for="file">📁 Choose CSV File</label>
-            <input type="file" id="file" name="file" accept=".csv" required />
-          </div>
-          <button type="submit" class="predict-btn">🚀 Run Prediction</button>
-        </form>
-      </div>
-
-      <div class="info-card">
-        <h3>📊 About the Project</h3>
-        <p>
-          The <b>Wafer Fault Detection System</b> uses advanced machine learning models
-          to identify faults in semiconductor wafers based on sensor data.
-          Upload your dataset to get instant predictions and analysis.
-        </p>
-        <ul>
-          <li>⚙️ Uses trained ML model (.pkl)</li>
-          <li>📈 Preprocessing via Scikit-learn pipeline</li>
-          <li>🧮 Predicts “Good” or “Bad” wafer</li>
-        </ul>
-      </div>
-    </div>
+    <form action="/predict" method="POST" enctype="multipart/form-data" class="upload-form">
+      <label for="file">📁 Choose CSV File</label>
+      <input type="file" id="file" name="file" accept=".csv" required>
+      <button type="submit">🚀 Run Prediction</button>
+    </form>
 
     <footer>
       <p>Developed by <b>Sonu Jha</b> | © 2025 Wafer Fault Detection</p>
